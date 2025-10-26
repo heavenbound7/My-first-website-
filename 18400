@@ -1,0 +1,15 @@
+<!DOCTYPE>
+<html>
+    <head > <title>My first webpage </title > </head>
+    <body>
+        <p>To access our products or to consult us to get a technical solution for your medical and biological problem , you can contact us through the following contacts :
+        <br>
+        <main> Email :nidren321@gmail.com
+        <br> Facebook :Eternal Technologies 
+        <br> Phone number :+263781194261
+        </main></p>
+        <li><a href="index.html">About </a></li>
+        <li><a href="products.html">Products </a></li>
+        <li><a href="contact.html">Contact</a></li>
+        </body>
+        </html>

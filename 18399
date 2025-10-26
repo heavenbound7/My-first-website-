@@ -1,0 +1,16 @@
+<!DOCTYPE>
+<html>
+    <head > <title>My first webpage </title> </head>
+    <body>
+     <p>  Here are some of the images showing our products. </p> 
+     <p>1.The artificial heart - a technical solution to replace the human heart 
+     <li><img src="artificial heart.jpg" alt="Artificial heart " width ="400" length ="200"></li> <br>
+     2.Dialysis machine - a machine used in kidney dialysis as part of treatment of kidney illnesses.
+      <li><img src="dialysis machine.jpg" alt="The dialysis machine " width="400" length ="200"></li> <br> 
+     3. Denture - an innovative product to replace the teeth in cases of damage 
+    <li><img src="denture.jpg" alt="Denture " width="300" length ="200"></li> </p>
+   <p>  <li><a href="index.html">About </a></li>
+        <li><a href="products.html">Products </a></li>
+        <li><a href="contact.html">Contact</a></li> </p>
+        </body>
+        </html>
